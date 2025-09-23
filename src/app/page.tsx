@@ -14,8 +14,6 @@ export default function Home() {
         <NavbarBase
           logoSrc="/images/logo.svg"
           logoAlt="MemePulse Logo"
-          logoWidth={120}
-          logoHeight={40}
           leftButtonText="Join Meme"
           onLeftButtonClick={() => console.log('Left button clicked')}
           className=""
