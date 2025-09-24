@@ -6,6 +6,7 @@ import CtaAbout from '@/components/sections/layouts/about/CtaAbout';
 import HowToBuy3D from '@/components/sections/layouts/howtobuy/3DHTB';
 import ExpandingGridTokenomics from '@/components/sections/layouts/tokenomics/ExpandingGridTokenomics';
 import FooterLogo from '@/components/footer/FooterLogo';
+import { CheckCircle, ShoppingCart, Wallet } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -36,20 +37,23 @@ export default function Home() {
       <div id="about" data-section="about">
         <CtaAbout
           title="What is MemePulse?"
-          descriptions={["MemePulse is a community-driven memecoin.", "Join us in this playful adventure!"]}
-        />
-      </div>
-      <div id="how-to-buy" data-section="how-to-buy">
-        <HowToBuy3D
-          title="How to Buy MemePulse"
-          steps={[
-            { title: "Step 1", description: "Connect your wallet.", image: "/images/placeholder1.avif", position: "left", isCenter: false },
-            { title: "Step 2", description: "Select your amount.", image: "/images/placeholder2.avif", position: "center", isCenter: true },
-            { title: "Step 3", description: "Confirm your transaction.", image: "/images/placeholder3.avif", position: "right", isCenter: false }
+          descriptions={[
+            "MemePulse is a community-driven memecoin.", 
+            "Join us in this playful adventure!"
           ]}
         />
       </div>
-      <div id="tokenomics" data-section="tokenomics">
+      <div id="how-to-buy" data-section="how-to-buy" className="scroll-mt-24">
+        <HowToBuy3D
+          title="How to Buy MemePulse"
+          steps={[
+            { title: "Connect Wallet", description: "Easily connect your wallet to begin.", image: "/images/placeholder1.avif", position: "left", isCenter: false },
+            { title: "Select Amount", description: "Choose how much you want to buy.", image: "/images/placeholder2.avif", position: "center", isCenter: true },
+            { title: "Confirm Transaction", description: "Finalize your purchase in seconds.", image: "/images/placeholder3.avif", position: "right", isCenter: false }
+          ]}
+        />
+      </div>
+      <div id="tokenomics" data-section="tokenomics" className="scroll-mt-24">
         <ExpandingGridTokenomics
           title="Tokenomics Overview"
           description="Our tokenomics are designed for community growth."
